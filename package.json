@@ -16,26 +16,26 @@
     "bundle:export": "next analyze export"
   },
   "dependencies": {
-    "@d-id/client-sdk": "^3.0.9",
-    "@google/genai": "^3.6.1",
-    "next": "16.4.6",
+    "@d-id/client-sdk": "^3.0.10",
+    "@google/genai": "^3.11.1",
+    "next": "16.5.3",
     "react": "19.3.1",
     "react-dom": "19.3.1"
   },
   "devDependencies": {
     "@tailwindcss/postcss": "^4.3.5",
-    "@types/node": "^26.6.11",
-    "@types/react": "19.3.3",
+    "@types/node": "^26.6.12",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
-    "eslint": "^10.16.0",
-    "eslint-config-next": "16.4.6",
-    "postcss": "^8.5.34",
+    "eslint": "^10.17.0",
+    "eslint-config-next": "16.5.3",
+    "postcss": "^8.5.35",
     "tailwindcss": "^4.3.5",
     "typescript": "~6.0.3",
     "typescript7": "npm:typescript@^7.0.2"
   },
   "overrides": {
-    "@types/react": "19.3.3",
+    "@types/react": "19.3.4",
     "@types/react-dom": "19.3.0",
     "zod@>=4.0.0 <4.6.7": "4.6.7"
   },
