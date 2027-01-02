@@ -1,0 +1,556 @@
+<!doctype html>
+<html lang="en">
+  <head>
+    <meta charset="utf-8" />
+    <meta name="viewport" content="width=device-width, initial-scale=1" />
+    <title>Séance | Set the stage for a reading</title>
+    <meta
+      name="description"
+      content="Run a webcam parlor game locally. A voice agent responds to the object you hold up while an expressive avatar delivers the reading."
+    />
+    <link rel="stylesheet" href="site.css" />
+    <script defer src="site.js"></script>
+  </head>
+  <body id="top" style="--tone: #d3c4f8">
+    <header>
+      <div class="wrap">
+        <nav aria-label="Main">
+          <a href="#top" class="brand"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M2 10v3" />
+              <path d="M6 6v11" />
+              <path d="M10 3v18" />
+              <path d="M14 8v7" />
+              <path d="M18 5v13" />
+              <path d="M22 10v3" /></svg
+            >Séance</a
+          >
+          <a href="#examples">Examples</a><a href="#setup">Setup</a>
+          <a href="https://github.com/piyush-gambhir/seance#readme">Docs</a
+          ><a href="https://github.com/piyush-gambhir/seance"
+            ><img
+              class="mark"
+              src="brands/github.png"
+              alt=""
+              width="24"
+              height="24"
+            />GitHub</a
+          >
+        </nav>
+        <div class="pitch">
+          <div>
+            <h1>Set the stage for a reading</h1>
+            <p>
+              Run a webcam parlor game locally. A voice agent responds to the
+              object you hold up while an expressive avatar delivers the
+              reading.
+            </p>
+            <div class="actions">
+              <a class="action" href="#setup"
+                >Get started
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M5 12h14" />
+                  <path d="m12 5 7 7-7 7" /></svg
+              ></a>
+              <a href="https://github.com/piyush-gambhir/seance#readme"
+                >Read docs
+                <svg
+                  aria-hidden="true"
+                  viewBox="0 0 24 24"
+                  fill="none"
+                  stroke="currentColor"
+                  stroke-width="1.8"
+                  stroke-linecap="round"
+                  stroke-linejoin="round"
+                >
+                  <path d="M7 7h10v10" />
+                  <path d="M7 17 17 7" /></svg
+              ></a>
+            </div>
+          </div>
+        </div>
+      </div>
+      <a class="print-scene" href="#preview"
+        ><span><strong>Voice input</strong>Try the preview</span></a
+      >
+      <div class="partners">
+        <span
+          ><img
+            class="mark"
+            src="brands/did.png"
+            alt=""
+            width="24"
+            height="24"
+          />D-ID</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/elevenlabs.png"
+            alt=""
+            width="24"
+            height="24"
+          />ElevenLabs</span
+        ><span
+          ><img
+            class="mark"
+            src="brands/next.png"
+            alt=""
+            width="24"
+            height="24"
+          />Next.js</span
+        >
+      </div>
+    </header>
+    <main class="wrap">
+      <div id="preview">
+        <div class="story">
+          <small
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="m18 16 4-4-4-4" />
+              <path d="m6 8-4 4 4 4" />
+              <path d="m14.5 4-5 16" /></svg
+            >Developer guide · Open source</small
+          >
+          <h2>Trace a reading through the system</h2>
+          <p>
+            Choose a stage to explore the flow from camera input to a spoken
+            reply. This illustration uses sample data and never activates your
+            camera or microphone.
+          </p>
+        </div>
+        <div
+          role="group"
+          class="showcase wave"
+          aria-label="Interactive preview"
+        >
+          <div class="surface">
+            <div class="chrome">
+              <svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="M2 10v3" />
+                <path d="M6 6v11" />
+                <path d="M10 3v18" />
+                <path d="M14 8v7" />
+                <path d="M18 5v13" />
+                <path d="M22 10v3" /></svg
+              ><strong>Séance</strong><small>Sample</small>
+            </div>
+            <div class="stage" aria-live="polite">
+              <div class="scene">
+                <div class="readout">
+                  <div><small>Visual input</small><b>Object in view</b></div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+                    />
+                  </svg>
+                </div>
+                <div class="chart">
+                  <i style="--h: 47%; --delay: 0ms"></i
+                  ><i style="--h: 64%; --delay: 16ms"></i
+                  ><i style="--h: 81%; --delay: 32ms"></i
+                  ><i style="--h: 10%; --delay: 48ms"></i
+                  ><i style="--h: 27%; --delay: 64ms"></i
+                  ><i style="--h: 44%; --delay: 80ms"></i
+                  ><i style="--h: 61%; --delay: 96ms"></i
+                  ><i style="--h: 78%; --delay: 112ms"></i
+                  ><i style="--h: 95%; --delay: 128ms"></i
+                  ><i style="--h: 24%; --delay: 144ms"></i
+                  ><i style="--h: 41%; --delay: 160ms"></i
+                  ><i style="--h: 58%; --delay: 176ms"></i
+                  ><i style="--h: 75%; --delay: 192ms"></i
+                  ><i style="--h: 92%; --delay: 208ms"></i
+                  ><i style="--h: 21%; --delay: 224ms"></i
+                  ><i style="--h: 38%; --delay: 240ms"></i
+                  ><i style="--h: 55%; --delay: 256ms"></i
+                  ><i style="--h: 72%; --delay: 272ms"></i
+                  ><i style="--h: 89%; --delay: 288ms"></i
+                  ><i style="--h: 18%; --delay: 304ms"></i
+                  ><i style="--h: 35%; --delay: 320ms"></i
+                  ><i style="--h: 52%; --delay: 336ms"></i
+                  ><i style="--h: 69%; --delay: 352ms"></i
+                  ><i style="--h: 86%; --delay: 368ms"></i
+                  ><i style="--h: 15%; --delay: 384ms"></i
+                  ><i style="--h: 32%; --delay: 400ms"></i
+                  ><i style="--h: 49%; --delay: 416ms"></i
+                  ><i style="--h: 66%; --delay: 432ms"></i
+                  ><i style="--h: 83%; --delay: 448ms"></i
+                  ><i style="--h: 12%; --delay: 464ms"></i
+                  ><i style="--h: 29%; --delay: 480ms"></i
+                  ><i style="--h: 46%; --delay: 496ms"></i
+                  ><i style="--h: 63%; --delay: 512ms"></i
+                  ><i style="--h: 80%; --delay: 528ms"></i
+                  ><i style="--h: 97%; --delay: 544ms"></i
+                  ><i style="--h: 26%; --delay: 560ms"></i
+                  ><i style="--h: 43%; --delay: 576ms"></i
+                  ><i style="--h: 60%; --delay: 592ms"></i
+                  ><i style="--h: 77%; --delay: 608ms"></i>
+                </div>
+                <small>A ceramic mug</small>
+              </div>
+              <div class="scene" hidden>
+                <div class="readout">
+                  <div><small>ElevenLabs</small><b>Spoken response</b></div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+                    />
+                  </svg>
+                </div>
+                <div class="chart">
+                  <i style="--h: 47%; --delay: 0ms"></i
+                  ><i style="--h: 81%; --delay: 16ms"></i
+                  ><i style="--h: 27%; --delay: 32ms"></i
+                  ><i style="--h: 61%; --delay: 48ms"></i
+                  ><i style="--h: 95%; --delay: 64ms"></i
+                  ><i style="--h: 41%; --delay: 80ms"></i
+                  ><i style="--h: 75%; --delay: 96ms"></i
+                  ><i style="--h: 21%; --delay: 112ms"></i
+                  ><i style="--h: 55%; --delay: 128ms"></i
+                  ><i style="--h: 89%; --delay: 144ms"></i
+                  ><i style="--h: 35%; --delay: 160ms"></i
+                  ><i style="--h: 69%; --delay: 176ms"></i
+                  ><i style="--h: 15%; --delay: 192ms"></i
+                  ><i style="--h: 49%; --delay: 208ms"></i
+                  ><i style="--h: 83%; --delay: 224ms"></i
+                  ><i style="--h: 29%; --delay: 240ms"></i
+                  ><i style="--h: 63%; --delay: 256ms"></i
+                  ><i style="--h: 97%; --delay: 272ms"></i
+                  ><i style="--h: 43%; --delay: 288ms"></i
+                  ><i style="--h: 77%; --delay: 304ms"></i
+                  ><i style="--h: 23%; --delay: 320ms"></i
+                  ><i style="--h: 57%; --delay: 336ms"></i
+                  ><i style="--h: 91%; --delay: 352ms"></i
+                  ><i style="--h: 37%; --delay: 368ms"></i
+                  ><i style="--h: 71%; --delay: 384ms"></i
+                  ><i style="--h: 17%; --delay: 400ms"></i
+                  ><i style="--h: 51%; --delay: 416ms"></i
+                  ><i style="--h: 85%; --delay: 432ms"></i
+                  ><i style="--h: 31%; --delay: 448ms"></i
+                  ><i style="--h: 65%; --delay: 464ms"></i
+                  ><i style="--h: 11%; --delay: 480ms"></i
+                  ><i style="--h: 45%; --delay: 496ms"></i
+                  ><i style="--h: 79%; --delay: 512ms"></i
+                  ><i style="--h: 25%; --delay: 528ms"></i
+                  ><i style="--h: 59%; --delay: 544ms"></i
+                  ><i style="--h: 93%; --delay: 560ms"></i
+                  ><i style="--h: 39%; --delay: 576ms"></i
+                  ><i style="--h: 73%; --delay: 592ms"></i
+                  ><i style="--h: 19%; --delay: 608ms"></i>
+                </div>
+                <small>Audio stream</small>
+              </div>
+              <div class="scene" hidden>
+                <div class="readout">
+                  <div><small>D-ID</small><b>Expressive playback</b></div>
+                  <svg
+                    aria-hidden="true"
+                    viewBox="0 0 24 24"
+                    fill="none"
+                    stroke="currentColor"
+                    stroke-width="1.8"
+                    stroke-linecap="round"
+                    stroke-linejoin="round"
+                  >
+                    <path
+                      d="M22 12h-2.48a2 2 0 0 0-1.93 1.46l-2.35 8.36a.25.25 0 0 1-.48 0L9.24 2.18a.25.25 0 0 0-.48 0l-2.35 8.36A2 2 0 0 1 4.49 12H2"
+                    />
+                  </svg>
+                </div>
+                <div class="chart">
+                  <i style="--h: 47%; --delay: 0ms"></i
+                  ><i style="--h: 10%; --delay: 16ms"></i
+                  ><i style="--h: 61%; --delay: 32ms"></i
+                  ><i style="--h: 24%; --delay: 48ms"></i
+                  ><i style="--h: 75%; --delay: 64ms"></i
+                  ><i style="--h: 38%; --delay: 80ms"></i
+                  ><i style="--h: 89%; --delay: 96ms"></i
+                  ><i style="--h: 52%; --delay: 112ms"></i
+                  ><i style="--h: 15%; --delay: 128ms"></i
+                  ><i style="--h: 66%; --delay: 144ms"></i
+                  ><i style="--h: 29%; --delay: 160ms"></i
+                  ><i style="--h: 80%; --delay: 176ms"></i
+                  ><i style="--h: 43%; --delay: 192ms"></i
+                  ><i style="--h: 94%; --delay: 208ms"></i
+                  ><i style="--h: 57%; --delay: 224ms"></i
+                  ><i style="--h: 20%; --delay: 240ms"></i
+                  ><i style="--h: 71%; --delay: 256ms"></i
+                  ><i style="--h: 34%; --delay: 272ms"></i
+                  ><i style="--h: 85%; --delay: 288ms"></i
+                  ><i style="--h: 48%; --delay: 304ms"></i
+                  ><i style="--h: 11%; --delay: 320ms"></i
+                  ><i style="--h: 62%; --delay: 336ms"></i
+                  ><i style="--h: 25%; --delay: 352ms"></i
+                  ><i style="--h: 76%; --delay: 368ms"></i
+                  ><i style="--h: 39%; --delay: 384ms"></i
+                  ><i style="--h: 90%; --delay: 400ms"></i
+                  ><i style="--h: 53%; --delay: 416ms"></i
+                  ><i style="--h: 16%; --delay: 432ms"></i
+                  ><i style="--h: 67%; --delay: 448ms"></i
+                  ><i style="--h: 30%; --delay: 464ms"></i
+                  ><i style="--h: 81%; --delay: 480ms"></i
+                  ><i style="--h: 44%; --delay: 496ms"></i
+                  ><i style="--h: 95%; --delay: 512ms"></i
+                  ><i style="--h: 58%; --delay: 528ms"></i
+                  ><i style="--h: 21%; --delay: 544ms"></i
+                  ><i style="--h: 72%; --delay: 560ms"></i
+                  ><i style="--h: 35%; --delay: 576ms"></i
+                  ><i style="--h: 86%; --delay: 592ms"></i
+                  ><i style="--h: 49%; --delay: 608ms"></i>
+                </div>
+                <small>Video stream</small>
+              </div>
+            </div>
+            <div class="switch" role="group" aria-label="Preview options">
+              <button aria-pressed="true">Camera</button
+              ><button aria-pressed="false">Voice</button
+              ><button aria-pressed="false">Avatar</button>
+            </div>
+          </div>
+        </div>
+      </div>
+      <section id="examples">
+        <div>
+          <h2>Walkthrough</h2>
+          <div class="choices" role="group" aria-label="Examples">
+            <button aria-controls="panel-0" aria-pressed="true">
+              Configure</button
+            ><button aria-controls="panel-1" aria-pressed="false">Launch</button
+            ><button aria-controls="panel-2" aria-pressed="false">Play</button>
+          </div>
+        </div>
+        <div aria-live="polite" style="min-width: 0">
+          <div class="example" id="panel-0">
+            <pre><code>.env.local</code></pre>
+            <p>
+              Use your own developer credentials and review provider usage
+              limits.
+            </p>
+          </div>
+          <div class="example" id="panel-1" hidden>
+            <pre><code>npm run dev</code></pre>
+            <p>Start the app after setup and open localhost on port 3000.</p>
+          </div>
+          <div class="example" id="panel-2" hidden>
+            <pre><code>Camera and microphone</code></pre>
+            <p>
+              Allow the browser to access your camera and microphone. Only show
+              objects you are comfortable sharing with the providers.
+            </p>
+          </div>
+        </div>
+      </section>
+      <section id="setup">
+        <div>
+          <h2>Get started</h2>
+          <p>
+            Create .env.local from .env.example and configure the D-ID and
+            ElevenLabs credentials first. Setup creates a provider resource and
+            can incur charges. Save the resulting agent ID and client key
+            locally before starting the app.
+          </p>
+        </div>
+        <div class="install">
+          <pre><code>npm ci
+npm run setup:agent</code></pre>
+          <button class="copy">
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <rect width="14" height="14" x="8" y="8" rx="2" ry="2" />
+              <path
+                d="M4 16c-1.1 0-2-.9-2-2V4c0-1.1.9-2 2-2h10c1.1 0 2 .9 2 2"
+              /></svg
+            ><span aria-live="polite">Copy</span>
+          </button>
+        </div>
+      </section>
+      <section class="notes">
+        <div>
+          <h2>Common questions</h2>
+          <a href="https://github.com/piyush-gambhir/seance#readme"
+            ><svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M12 5v16" />
+              <path
+                d="M20.001 19A2 2 0 0 0 22 17V5a2 2 0 0 0-1.999-2L16 3.002A5 5 0 0 0 12 5a5 5 0 0 0-4-2H4a2 2 0 0 0-2 2v12a2 2 0 0 0 1.999 2H8a5 5 0 0 1 4 2 5 5 0 0 1 4-2z"
+              />
+            </svg>
+            Project guide
+            <svg
+              aria-hidden="true"
+              viewBox="0 0 24 24"
+              fill="none"
+              stroke="currentColor"
+              stroke-width="1.8"
+              stroke-linecap="round"
+              stroke-linejoin="round"
+            >
+              <path d="M7 7h10v10" />
+              <path d="M7 17 17 7" /></svg
+          ></a>
+        </div>
+        <div>
+          <details>
+            <summary>
+              Which credentials are needed?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Provide the D-ID API key, ElevenLabs API key and ElevenLabs agent
+              ID. Keep the keys in the server environment.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Does setup create resources?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Yes. The setup script creates a provider agent. Save its returned
+              identifiers and check your account before running it again.
+            </p>
+          </details>
+          <details>
+            <summary>
+              Why is the camera blank?<svg
+                aria-hidden="true"
+                viewBox="0 0 24 24"
+                fill="none"
+                stroke="currentColor"
+                stroke-width="1.8"
+                stroke-linecap="round"
+                stroke-linejoin="round"
+              >
+                <path d="m6 9 6 6 6-6" />
+              </svg>
+            </summary>
+            <p>
+              Check the browser permission for this origin and close any other
+              application holding the camera. Use localhost during development.
+            </p>
+          </details>
+        </div>
+      </section>
+    </main>
+    <footer>
+      <div class="wrap">
+        <a href="#top" class="brand"
+          ><svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M2 10v3" />
+            <path d="M6 6v11" />
+            <path d="M10 3v18" />
+            <path d="M14 8v7" />
+            <path d="M18 5v13" />
+            <path d="M22 10v3" /></svg
+          >Séance</a
+        ><a href="https://github.com/piyush-gambhir/seance#readme"
+          >Documentation</a
+        ><a href="https://github.com/piyush-gambhir/seance/issues"
+          >Issues
+          <svg
+            aria-hidden="true"
+            viewBox="0 0 24 24"
+            fill="none"
+            stroke="currentColor"
+            stroke-width="1.8"
+            stroke-linecap="round"
+            stroke-linejoin="round"
+          >
+            <path d="M7 7h10v10" />
+            <path d="M7 17 17 7" /></svg
+        ></a>
+      </div>
+      <div class="credit">
+        Independent project. Product names and logos belong to their respective
+        owners. <a href="brands/sources.md">Logo sources</a>
+      </div>
+    </footer>
+  </body>
+</html>
